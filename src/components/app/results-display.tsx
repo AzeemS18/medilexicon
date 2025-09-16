@@ -48,9 +48,9 @@ export function ResultsDisplay({ result, onUpdateRecord }: ResultsDisplayProps) 
        {primarySuggestion ? (
          <Card className="shadow-lg">
            <CardHeader>
-             <CardTitle className="font-headline">Mapping Suggestion</CardTitle>
+             <CardTitle className="font-headline">ICD-11 & TM2 Mapping</CardTitle>
              <CardDescription>
-               Suggestion for patient '{originalQuery.patientId}'.
+               Mapping for patient '{originalQuery.patientId}'.
              </CardDescription>
            </CardHeader>
            <CardContent className="space-y-4">
