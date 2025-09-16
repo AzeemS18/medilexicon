@@ -18,3 +18,47 @@ id,patientId,diagnosis,system,mappedCode,timestamp
 *   Panchakarma therapies (Ayurvedic detoxification procedures) may be recommended by a practitioner.
 5. Practitioner Note:
 *   Consult a qualified practitioner for dosage and personalized treatment.",LA8.0,Prameha,5A11,Type 2 diabetes mellitus
+1758039508742,P12345,"Vata-related musculoskeletal imbalance causing muscle pain, stiffness, or discomfort.",Siddha,LA11.0,ICD-11 TM2,2025-09-16T16:18:28.742Z,"- Imbalance of Vata dosha in Siddha medicine.
+- Manifests as musculoskeletal pain, stiffness, or discomfort.
+- Characterized by dryness, coldness, and instability.","1. Lifestyle Guidelines:
+*   Maintain a regular sleep schedule, avoid excessive exertion, and manage stress effectively.
+2. Dietary Recommendations:
+*   Consume warm, cooked foods, and incorporate foods that are grounding and nourishing, such as soups, stews, and warm porridges. Avoid cold, raw, and dry foods.
+3. Herbal / Pharmacological Remedies:
+*   Consult a Siddha practitioner for specific herbal remedies that balance Vata, such as those with warming and grounding properties.  Examples may include Ashwagandha, Bala, or Shatavari (though specific formulations and dosages must be determined by a practitioner).
+4. Therapeutic / Regimental Therapies (if applicable):
+*   Abhyanga (oil massage) may be beneficial to alleviate stiffness and pain.  Other therapies such as Shirodhara (oil pouring on the forehead) or Swedana (sudation) may also be considered under the guidance of a practitioner.
+5. Practitioner Note:
+*   Consult a qualified Siddha practitioner for dosage and personalized treatment.",LA11.0,Vata disorder,M79.9,Unspecified musculoskeletal pain
+1758039553961,P123,kamala,Ayurveda,LA14.0,ICD-11 TM2,2025-09-16T16:19:13.961Z,"- Jaundice is a yellowish discoloration of the skin, sclera (whites of the eyes), and mucous membranes caused by an increase in bilirubin in the blood.
+- In Ayurveda, Kamala is considered a manifestation of vitiated Pitta dosha, often associated with liver dysfunction.","1. Lifestyle Guidelines:
+*   Maintain a regular sleep-wake cycle.
+*   Engage in moderate physical activity.
+*   Manage stress effectively through yoga or meditation.
+2. Dietary Recommendations:
+*   Consume easily digestible foods.
+*   Avoid heavy, oily, and spicy foods.
+*   Include foods rich in antioxidants and liver-protective nutrients.
+3. Herbal / Pharmacological Remedies:
+*   Consult an Ayurvedic practitioner for specific herbal remedies like Kutki, Punarnava, and Bhumiamla.
+*   Consider using liver-supporting supplements like milk thistle or turmeric.
+4. Therapeutic / Regimental Therapies (if applicable):
+*   Panchakarma therapies like Virechana (therapeutic purgation) may be recommended by an Ayurvedic practitioner.
+5. Practitioner Note:
+*   Consult a qualified practitioner for dosage and personalized treatment.",LA14.0,Jaundice disorder,K83,Other specified disorders of liver
+1758039580796,P12345,Ama Vata,Ayurveda,LA10.0,ICD-11 TM2,2025-09-16T16:19:40.796Z,"- Imbalance of Vata dosha, characterized by dryness, coldness, and irregularity.
+- Presence of Ama (toxins) further aggravates the condition.
+- Manifests as various symptoms depending on the affected body system.","1. Lifestyle Guidelines:
+*   Maintain a regular routine, avoid excessive exertion, and ensure adequate rest.
+*   Practice stress-reducing techniques like yoga and meditation.
+2. Dietary Recommendations:
+*   Consume warm, cooked, and easily digestible foods.
+*   Include foods that pacify Vata, such as warm soups, stews, and cooked vegetables.
+*   Avoid cold, dry, and raw foods.
+3. Herbal / Pharmacological Remedies:
+*   Consult an Ayurvedic practitioner for specific herbal remedies like Ashwagandha, Shatavari, and Jatamansi.
+4. Therapeutic / Regimental Therapies (if applicable):
+*   Abhyanga (Ayurvedic massage) can be beneficial.
+*   Panchakarma therapies may be recommended by a practitioner.
+5. Practitioner Note:
+*   Consult a qualified practitioner for dosage and personalized treatment.",LA10.0,Vata disorder with Ama,1A78.0,Rheumatoid arthritis
